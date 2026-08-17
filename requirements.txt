@@ -1,0 +1,24 @@
+# ---- core ----
+python-dotenv
+
+# ---- CrewAI (agents) ----
+crewai
+crewai-tools
+
+# ---- LangChain (RAG: loaders, splitters, embeddings, vector store) ----
+langchain-community
+langchain-text-splitters
+langchain-openai
+pypdf
+faiss-cpu
+
+# ---- web search tool ----
+google-search-results
+
+# ---- approach1_python_only.py: Gmail (IMAP/SMTP) + Google Sheets ----
+gspread
+google-auth
+
+# ---- streamlit_dashboard.py: monitoring dashboard ----
+streamlit
+pandas
